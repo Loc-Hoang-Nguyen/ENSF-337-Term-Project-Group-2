@@ -50,7 +50,7 @@ int main()
     // USER INTERACTION BEGINS
     
     // "Title" message
-    std::cout << "\nVersion: PRE1.0\n"
+    std::cout << "\nVersion: 1.0\n"
     << "Term Project - Flight Management Program in C++\n"
     << "Produced by: Max MacPhee, Loc Hoang Nguyen, Malik Ali Imran Khan\n"
     << "Year: 2026" 
