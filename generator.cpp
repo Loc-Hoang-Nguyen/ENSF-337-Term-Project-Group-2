@@ -1,6 +1,12 @@
 /*
-THIS FILE IS USED FOR GENERATING TEST CASE
-it is also ugly as hell, don't bother too much with it
+This file is used to generate large quantities of random data for the second test case
+
+To re-generate test case 2: (WINDOWS ONLY)
+Compile with the following flags:
+-std=c++17 -Wall -Wextra -Wpedantic generator.cpp AirlineUtility.cpp Passenger.cpp Flight.cpp FileRecordIO.cpp -o generator.exe
+
+Then run with:
+.\generator.exe
 */
 
 #include <iostream>

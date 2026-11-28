@@ -1,8 +1,5 @@
-// Declare the Passenger class in this file.
-//
-// Add the passenger information shown in the project class diagram.
-// Declare the constructor and any accessors needed by the other classes.
-// Declare the operation that displays one passenger's information.
+// Declares the Passenger class
+
 #ifndef PASSENGER_H
 #define PASSENGER_H
 
@@ -28,56 +25,50 @@ class Passenger{
         char seat_letter;
     public:
         Passenger();
-        /* PROMISE
-         *  A Default Value for Passenger
-         * Comment
-         *  Just use an empty/0 really, this is only neccesary for vector
+        /* PROMISES:
+         *  Provides default/empty values for a Passenger object
          */
 
         Passenger(const PassengerRecord& source);
-        /* PROMISE
-         *  Initialize with the value from PassengerRecord
-         * Comment
-         *  FileRecordIO get values for PassengerRecord
-         *  so need intermediate step
+        /* PROMISES:
+         *  Initializes values for a Passenger object using those in a PassengerRecord object
          */
 
-        //Copy initializer, assignment operator and destructor not needed
+        // Copy constructor, overloaded assignment operator, and destructor are not needed
 
         void print() const;
-        /* PROMISE
-         *  Print out a row of data
-         *  Reference the option 4 in the D2L example for formatting
+        /* PROMISES:
+         *  Prints out the relevant data of a Passenger object that it is called on as one row
          */
 
         int getID() const;
-        /* PROMISE
-         *  Return the passenger_id
+        /* PROMISES:
+         *  Returns the passenger_id of the Passenger object it is called on
          */
 
         int getSeatRow() const;
-        /* PROMISE
-         *  Return the seat_row
+        /* PROMISES:
+         *  Returns the seat_row of the Passenger object it is called on
          */
 
         char getSeatLetter() const;
-        /* PROMISE
-         *  Return the seat_letter
+        /* PROMISES:
+         *  Returns the seat_letter of the Passenger object it is called on
          */
 
         const std::string& getFirstName() const;
-        /* PROMISE
-         *  Return the first_name
+        /* PROMISES:
+         *  Returns the first_name of the Passenger object it is called on
          */
 
         const std::string& getLastName() const;
-        /* PROMISE
-         *  Return the last_name
+        /* PROMISES:
+         *  Returns the last_name of the Passenger object it is called on
          */
 
         PassengerRecord getRecord(const std::string& flight_code) const;
-        /* PROMISE
-         *  Return an equivalent PassengerRecord object with this class data for exporting
+        /* PROMISES:
+         *  Return a PassengerRecord containing the relevant data of this Passenger object
          */
 };
 

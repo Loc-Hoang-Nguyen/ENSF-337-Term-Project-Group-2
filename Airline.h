@@ -18,12 +18,12 @@ class Airline
     public:
         Airline();
         /* PROMISES:
-         *  Provides default empty values for an Airline object.
+         *  Provides default empty values for an Airline object
          */
 
         void displayFlights() const;
         /* PROMISES:
-         *  Displays the flights stored in the Airline object it is called on.
+         *  Displays the flights stored in the Airline object it is called on
          */
 
         Flight* findFlight();

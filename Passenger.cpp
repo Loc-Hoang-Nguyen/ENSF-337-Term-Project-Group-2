@@ -1,4 +1,5 @@
-// Implement the Passenger member functions declared in Passenger.h.
+// Implements the Passenger class
+
 #include "Passenger.h"
 
 #include <iomanip>
