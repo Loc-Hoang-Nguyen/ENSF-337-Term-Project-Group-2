@@ -16,11 +16,11 @@ Run test case 2:
 MAC: (Untested, all members on Windows)
 
 Compile test case 1:
-clang++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp AirlineUtility.cpp Passenger.cpp Flight.cpp Airline.cpp FileRecordIO.cpp -o main.exe
+clang++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp AirlineUtility.cpp Passenger.cpp Flight.cpp Airline.cpp FileRecordIO.cpp -o main
 Compile test case 2:
-clang++ -std=c++17 -Wall -Wextra -Wpedantic -DTEST2 main.cpp AirlineUtility.cpp Passenger.cpp Flight.cpp Airline.cpp FileRecordIO.cpp -o test2.exe
+clang++ -std=c++17 -Wall -Wextra -Wpedantic -DTEST2 main.cpp AirlineUtility.cpp Passenger.cpp Flight.cpp Airline.cpp FileRecordIO.cpp -o test2
 
 Run test case 1:
-./main.exe
+./main
 Run test case 2:
-./test2.exe
+./test2
